@@ -41,7 +41,7 @@ jobs:
 
       - name: Run agent
         run: |
-          agy -p "$TASK" --mode auto --dangerously-skip-permissions
+          agy -p "$TASK" --model gemini-3.8-flash-medium --mode auto --dangerously-skip-permissions
 
       - name: Commit and push results
         run: |
