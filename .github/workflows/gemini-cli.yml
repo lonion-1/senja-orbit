@@ -35,7 +35,7 @@ jobs:
 
       - name: Run agent
         run: |
-          gemini -p "$TASK" --yolo --skip-trust
+          timeout 900 gemini -p "$TASK" -m gemini-3.8-flash --yolo --skip-trust
 
       - name: Commit and push results
         run: |
