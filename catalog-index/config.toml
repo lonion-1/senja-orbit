@@ -1,0 +1,45 @@
+[run]
+minutes = 210
+max_stores = 400
+delay_seconds = 2.0
+timeout_seconds = 12
+pages_per_query = 5
+
+[filter]
+min_price_majority = 150
+price_band_low = 200
+price_band_high = 700
+
+[discovery]
+queries = [
+  "vintage dress shop mannequin consignment boutique",
+  "designer consignment dresses shop mannequin",
+  "vintage evening dress boutique online shop",
+  "luxury resale dresses boutique shop online",
+  "vintage clothing store dresses dress form shop",
+  "antique vintage dress shop online boutique",
+  "pre-owned designer dress boutique shop",
+  "vintage bridal dress shop mannequin",
+  "modest luxury abaya boutique shop online",
+  "leather goods boutique handmade shop online wallet",
+  "site:etsy.com/shop vintage dress mannequin",
+  "site:etsy.com/shop antique dress boutique",
+  "vintage dress shop Australia boutique online",
+  "vintage dress shop London boutique online",
+  "vintage dress shop Paris boutique online",
+  "vintage dress shop New York consignment",
+  "vintage dress shop Los Angeles boutique",
+  "designer vintage clothing shop dresses online",
+  "second hand designer dresses shop boutique Europe",
+  "vintage cocktail dress shop online boutique",
+]
+skip_domains = [
+  "bing.com", "microsoft.com", "google.com", "facebook.com", "instagram.com",
+  "pinterest.com", "youtube.com", "tiktok.com", "amazon.com", "ebay.com",
+  "wikipedia.org", "reddit.com", "x.com", "twitter.com",
+  "amarcordvintagefashion.com", "deargolden.com", "resurrectionvintage.com",
+  "vintagedresscloset.com", "forestgirlclothing.com", "peachyden.co.uk",
+  "marlowandmae.com", "hearttroops.com", "frontierleather.com.au",
+  "scarletdarkness.com", "loquefueboutique.com", "laboutiqueresale.com",
+  "shop.pinetti.it", "scatoladeltempo.com",
+]
