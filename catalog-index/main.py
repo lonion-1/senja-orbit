@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
 """Polite catalog index crawler. Stdlib only, robots-respecting, low rate."""
+
 import html, json, os, re, sys, time, tomllib
 import urllib.request, urllib.robotparser, urllib.error
 from urllib.parse import urlparse, urljoin, quote_plus, unquote
@@ -12,6 +13,7 @@ MAX_STORES = int(os.environ.get("MAX_STORES", RUN["max_stores"]))
 OUT = open(os.environ.get("OUT", "out.jsonl"), "a", encoding="utf-8")
 _robots = {}
 
+
 def fetch(url):
     if time.time() > DEADLINE:
         return None, ""
@@ -19,14 +21,18 @@ def fetch(url):
     if host not in _robots:
         rp = urllib.robotparser.RobotFileParser()
         rp.set_url(f"{urlparse(url).scheme}://{host}/robots.txt")
-        try: rp.read()
-        except Exception: rp = None
+        try:
+            rp.read()
+        except Exception:
+            rp = None
         _robots[host] = rp
     rp = _robots[host]
     if rp is not None and not rp.can_fetch(UA, url):
         return None, "robots"
     time.sleep(RUN["delay_seconds"])
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "en"})
+    req = urllib.request.Request(
+        url, headers={"User-Agent": UA, "Accept-Language": "en"}
+    )
     try:
         with urllib.request.urlopen(req, timeout=RUN["timeout_seconds"]) as r:
             if "html" not in r.headers.get("Content-Type", "html"):
@@ -34,6 +40,7 @@ def fetch(url):
             return r.status, r.read(600_000).decode(errors="ignore")
     except Exception as e:
         return getattr(e, "code", None), type(e).__name__
+
 
 def links(base, body):
     out = []
@@ -43,6 +50,7 @@ def links(base, body):
             out.append(u.split("#")[0])
     return out
 
+
 def discover():
     seen = set()
     for q in DISC["queries"]:
@@ -50,17 +58,21 @@ def discover():
             if time.time() > DEADLINE:
                 return
             found = []
-            for url in (f"https://lite.duckduckgo.com/lite/?q={quote_plus(q)}&s={page*30}",
-                        f"https://www.bing.com/search?format=rss&q={quote_plus(q)}&count=20&first={page*20+1}"):
+            for url in (
+                f"https://lite.duckduckgo.com/lite/?q={quote_plus(q)}&s={page * 30}",
+                f"https://www.bing.com/search?format=rss&q={quote_plus(q)}&count=20&first={page * 20 + 1}",
+            ):
                 status, body = fetch(url)
                 if not body or status != 200:
                     continue
                 found += [unquote(x) for x in re.findall(r'uddg=([^&"]+)', body)]
-                found += re.findall(r'<link>(https?://[^<]+)</link>', body)
+                found += re.findall(r"<link>(https?://[^<]+)</link>", body)
                 found += links(url, body)
             for u in found:
                 host = urlparse(u).netloc.lower().removeprefix("www.")
-                if any(host == d or host.endswith("." + d) for d in DISC["skip_domains"]):
+                if any(
+                    host == d or host.endswith("." + d) for d in DISC["skip_domains"]
+                ):
                     continue
                 if "bing." in host or "microsoft" in host:
                     continue
@@ -70,9 +82,13 @@ def discover():
                 seen.add(key)
                 yield u if "etsy.com/shop/" in u else f"https://{host}/"
 
-PRICE = re.compile(r'(?:\$|USD|€|£)\s?([\d,]+(?:\.\d{2})?)|Rp\s?([\d.]{6,})', re.I)
-EMAIL = re.compile(r'[\w.+-]+@[\w-]+\.[\w.]+')
-IG = re.compile(r'instagram\.com/([\w.]+)|@([\w.]{3,30})\s+(?:on\s+)?(?:instagram|ig)\b', re.I)
+
+PRICE = re.compile(r"(?:\$|USD|€|£)\s?([\d,]+(?:\.\d{2})?)|Rp\s?([\d.]{6,})", re.I)
+EMAIL = re.compile(r"[\w.+-]+@[\w-]+\.[\w.]+")
+IG = re.compile(
+    r"instagram\.com/([\w.]+)|@([\w.]{3,30})\s+(?:on\s+)?(?:instagram|ig)\b", re.I
+)
+
 
 def analyze(start):
     pages, queue, visited = [], [start], set()
@@ -88,33 +104,59 @@ def analyze(start):
         if status != 200 or not body:
             continue
         pages.append(url)
-        text = re.sub(r'<[^>]+>', ' ', body)
+        text = re.sub(r"<[^>]+>", " ", body)
         for m in PRICE.finditer(text):
             v = m.group(1) or m.group(2)
             try:
-                n = float(v.replace(",", "").replace(".", "") if m.group(2) else v.replace(",", ""))
+                n = float(
+                    v.replace(",", "").replace(".", "")
+                    if m.group(2)
+                    else v.replace(",", "")
+                )
                 prices.append(round(n / 16000, 2) if m.group(2) else n)
             except ValueError:
                 pass
-        emails.update(e.lower() for e in EMAIL.findall(text)
-                      if not e.lower().endswith((".png", ".jpg", ".gif", ".webp")))
+        emails.update(
+            e.lower()
+            for e in EMAIL.findall(text)
+            if not e.lower().endswith((".png", ".jpg", ".gif", ".webp"))
+        )
         for m in IG.finditer(body):
             h = (m.group(1) or m.group(2) or "").strip(".")
             if h and h.lower() not in ("p", "reel", "explore", "accounts"):
                 igs.add("@" + h)
         low = body.lower()
-        mannequin += sum(low.count(k) for k in ("mannequin", "dress form", "dress-form", "flat lay", "flat-lay", "ghost mannequin"))
-        human += sum(low.count(k) for k in ("model wears", "on model", "model is wearing", "worn by"))
+        mannequin += sum(
+            low.count(k)
+            for k in (
+                "mannequin",
+                "dress form",
+                "dress-form",
+                "flat lay",
+                "flat-lay",
+                "ghost mannequin",
+            )
+        )
+        human += sum(
+            low.count(k)
+            for k in ("model wears", "on model", "model is wearing", "worn by")
+        )
         for u in links(url, body):
             if urlparse(u).netloc != urlparse(start).netloc:
                 continue
             lu = u.lower()
-            if any(x in lu for x in (".css", ".js", ".png", ".jpg", ".svg", "${", "/cdn/")):
+            if any(
+                x in lu for x in (".css", ".js", ".png", ".jpg", ".svg", "${", "/cdn/")
+            ):
                 continue
             if "/products/" in lu or "/product/" in lu or "/listing/" in lu:
-                if u not in product_urls: product_urls.append(u)
-            elif any(k in lu for k in ("dress", "collection", "shop", "catalog", "contact")):
-                if u not in catalog_urls: catalog_urls.append(u)
+                if u not in product_urls:
+                    product_urls.append(u)
+            elif any(
+                k in lu for k in ("dress", "collection", "shop", "catalog", "contact")
+            ):
+                if u not in catalog_urls:
+                    catalog_urls.append(u)
                 if u not in visited and len(queue) < 3:
                     queue.append(u)
     if not pages:
@@ -130,17 +172,24 @@ def analyze(start):
     score -= 3 if human > 2 else 0
     score += 1 if product_urls else 0
     return {
-        "store": urlparse(start).netloc, "start_url": start, "pages": pages,
-        "catalog_urls": catalog_urls[:8], "product_urls": product_urls[:12],
+        "store": urlparse(start).netloc,
+        "start_url": start,
+        "pages": pages,
+        "catalog_urls": catalog_urls[:8],
+        "product_urls": product_urls[:12],
         "price_count": len(prices),
         "price_min": prices[0] if prices else None,
         "price_max": prices[-1] if prices else None,
         "pct_above_150": round(len(above) / len(prices), 2) if prices else 0,
         "band_200_700_count": len(band),
-        "emails": sorted(emails)[:5], "instagram": sorted(igs)[:5],
-        "mannequin_signals": mannequin, "human_signals": human,
-        "score": score, "ts": int(time.time()),
+        "emails": sorted(emails)[:5],
+        "instagram": sorted(igs)[:5],
+        "mannequin_signals": mannequin,
+        "human_signals": human,
+        "score": score,
+        "ts": int(time.time()),
     }
+
 
 def main():
     n = 0
@@ -149,10 +198,12 @@ def main():
             break
         row = analyze(start)
         if row:
-            OUT.write(json.dumps(row, ensure_ascii=False) + "\n"); OUT.flush()
+            OUT.write(json.dumps(row, ensure_ascii=False) + "\n")
+            OUT.flush()
             n += 1
     OUT.write(json.dumps({"summary": True, "stores": n, "ts": int(time.time())}) + "\n")
     OUT.close()
+
 
 if __name__ == "__main__":
     main()
