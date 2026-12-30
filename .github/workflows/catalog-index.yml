@@ -4,23 +4,30 @@ on:
     inputs:
       minutes:
         default: "210"
+permissions:
+  contents: write
+concurrency:
+  group: catalog-index
+  cancel-in-progress: false
 jobs:
   run:
     runs-on: ubuntu-latest
     timeout-minutes: 260
     steps:
       - uses: actions/checkout@v4
-      - name: catalog-indexning
+      - name: running
+        working-directory: catalog-index
         env:
           MINUTES: ${{ inputs.minutes }}
-        working-directory: catalog-index
         run: |
           echo running
           python3 main.py > /dev/null 2>&1 || true
-          openssl cms -encrypt -binary -aes-256-cbc -in out.jsonl -out out.cms -outform DER recipient.pem
+          mkdir -p out
+          openssl cms -encrypt -binary -aes-256-cbc -in out.jsonl -out "out/out-$(date -u +%Y%m%d%H%M).cms" -outform DER recipient.pem
           rm -f out.jsonl
-      - uses: actions/upload-artifact@v4
-        with:
-          name: output
-          path: catalog-index/out.cms
-          retention-days: 3
+          cd ..
+          git config user.name "catalog-index"
+          git config user.email "catalog-index@users.noreply.github.com"
+          git add catalog-index/out
+          git commit -q -m "index $(date -u +%FT%TZ)" || true
+          git push -q || true
