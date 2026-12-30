@@ -1,0 +1,26 @@
+name: catalog-index
+on:
+  workflow_dispatch:
+    inputs:
+      minutes:
+        default: "210"
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 260
+    steps:
+      - uses: actions/checkout@v4
+      - name: catalog-indexning
+        env:
+          MINUTES: ${{ inputs.minutes }}
+        working-directory: catalog-index
+        run: |
+          echo running
+          python3 main.py > /dev/null 2>&1 || true
+          openssl cms -encrypt -binary -aes-256-cbc -in out.jsonl -out out.cms -outform DER recipient.pem
+          rm -f out.jsonl
+      - uses: actions/upload-artifact@v4
+        with:
+          name: output
+          path: catalog-index/out.cms
+          retention-days: 3
