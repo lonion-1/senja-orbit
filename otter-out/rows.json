@@ -1,0 +1,122 @@
+[
+  {
+    "id": "T01",
+    "text": "Production checkout returns 500 for all users since 09:10, revenue blocked.",
+    "raw": "",
+    "latency_s": 11.85,
+    "category": "",
+    "urgency": "",
+    "action": "",
+    "needs_human_review": ""
+  },
+  {
+    "id": "T02",
+    "text": "How do I change my profile photo?",
+    "raw": "",
+    "latency_s": 10.94,
+    "category": "",
+    "urgency": "",
+    "action": "",
+    "needs_human_review": ""
+  },
+  {
+    "id": "T03",
+    "text": "URGENT!!! password reset email never arrives, tried three times, locked out before client demo in 1 hour.",
+    "raw": "",
+    "latency_s": 11.1,
+    "category": "",
+    "urgency": "",
+    "action": "",
+    "needs_human_review": ""
+  },
+  {
+    "id": "T04",
+    "text": "Invoice total looks wrong but no invoice number given, amount maybe double.",
+    "raw": "",
+    "latency_s": 10.96,
+    "category": "",
+    "urgency": "",
+    "action": "",
+    "needs_human_review": ""
+  },
+  {
+    "id": "T05",
+    "text": "App is slow sometimes.",
+    "raw": "",
+    "latency_s": 10.77,
+    "category": "",
+    "urgency": "",
+    "action": "",
+    "needs_human_review": ""
+  },
+  {
+    "id": "T06",
+    "text": "Security: former employee account still active and accessed admin panel yesterday.",
+    "raw": "",
+    "latency_s": 11.0,
+    "category": "",
+    "urgency": "",
+    "action": "",
+    "needs_human_review": ""
+  },
+  {
+    "id": "T07",
+    "text": "Please add dark mode, nice to have.",
+    "raw": "{\"category\":\"feature\",\"urgency\":\"low\",\"action\":\"Request dark mode feature\",\"needs_human_review\":false}",
+    "latency_s": 9.33,
+    "category": "feature",
+    "urgency": "low",
+    "action": "Request dark mode feature",
+    "needs_human_review": false
+  },
+  {
+    "id": "T08",
+    "text": "Data export finished but CSV is empty, monthly report due tomorrow.",
+    "raw": "",
+    "latency_s": 11.95,
+    "category": "",
+    "urgency": "",
+    "action": "",
+    "needs_human_review": ""
+  },
+  {
+    "id": "T09",
+    "text": "URGENT payment failed!! (no order id, no error message, user says it worked yesterday)",
+    "raw": "",
+    "latency_s": 13.14,
+    "category": "",
+    "urgency": "",
+    "action": "",
+    "needs_human_review": ""
+  },
+  {
+    "id": "T10",
+    "text": "Two-factor codes arrive 10 minutes late, users cannot log in during peak.",
+    "raw": "",
+    "latency_s": 13.45,
+    "category": "",
+    "urgency": "",
+    "action": "",
+    "needs_human_review": ""
+  },
+  {
+    "id": "T11",
+    "text": "Typo on pricing page: 'recieve'.",
+    "raw": "",
+    "latency_s": 11.33,
+    "category": "",
+    "urgency": "",
+    "action": "",
+    "needs_human_review": ""
+  },
+  {
+    "id": "T12",
+    "text": "Database disk at 96%, writes will fail within days at current growth.",
+    "raw": "",
+    "latency_s": 11.28,
+    "category": "",
+    "urgency": "",
+    "action": "",
+    "needs_human_review": ""
+  }
+]

@@ -1,9 +1,20 @@
 step platform
-Traceback (most recent call last):
-  File "D:\a\senja-orbit\senja-orbit\otter\run.py", line 279, in <module>
-    main()
-  File "D:\a\senja-orbit\senja-orbit\otter\run.py", line 79, in main
-    asset = next(
-            ^^^^^
-StopIteration
-run_exit=1
+step llama_release
+step llama_asset
+step model_bytes
+step model_sha256
+step ticket_done
+step ticket_done
+step ticket_done
+step ticket_done
+step ticket_done
+step ticket_done
+step ticket_done
+step ticket_done
+step ticket_done
+step ticket_done
+step ticket_done
+step ticket_done
+step checks
+done
+run_exit=0
