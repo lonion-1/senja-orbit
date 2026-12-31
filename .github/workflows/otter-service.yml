@@ -32,7 +32,7 @@ jobs:
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force otter-out | Out-Null
-          python otter/run.py > otter-out/run-log.txt 2>&1
+          python otter/redteam.py > otter-out/run-log.txt 2>&1
           echo "run_exit=$LASTEXITCODE" >> otter-out/run-log.txt
           exit 0
       - name: publish
@@ -47,7 +47,7 @@ jobs:
           git reset
           git add otter-out
           git commit -m "otter: run output"
-          git push --force origin HEAD:otter-out
+          git push --force origin HEAD:otter-out2
           exit 0
       - uses: actions/upload-artifact@v4
         if: always()
