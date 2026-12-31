@@ -32,7 +32,10 @@ jobs:
         shell: pwsh
         run: |
           New-Item -ItemType Directory -Force otter-out | Out-Null
+          $env:PYTHONIOENCODING='utf-8'
           python otter/redteam.py > otter-out/run-log.txt 2>&1
+          echo "run1_exit=$LASTEXITCODE" >> otter-out/run-log.txt
+          python otter/redteam2.py > otter-out/run-log2.txt 2>&1
           echo "run_exit=$LASTEXITCODE" >> otter-out/run-log.txt
           exit 0
       - name: publish
