@@ -35,6 +35,7 @@ jobs:
         run: |
           New-Item -ItemType Directory -Force otter-out | Out-Null
           pip install playwright -q
+          python -m playwright install ffmpeg
           python otter/live_video.py > otter-out/run-log.txt 2>&1
           echo "run_exit=$LASTEXITCODE" >> otter-out/run-log.txt
           exit 0
