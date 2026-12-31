@@ -1,0 +1,139 @@
+$ node --test packages/core/test/*.test.js
+✔ transcript rebuilds streamed parts and closes them when the run ends (3.221ms)
+✔ settings are validated, never patched up (0.6654ms)
+✔ SKILL.md metadata carries routing declarations (6.5086ms)
+✔ bundled skills load with one tool per structured operation (12.5782ms)
+✔ Chinese and English tasks preload each built-in skill (9.064ms)
+✔ task coach tracks attachment paths and preserves the user goal (12.6529ms)
+✔ skill bridge serves list, load and read_resource to the token holder only (274.1413ms)
+✔ host diagnostics translate without translating third-party tool output (2.334ms)
+✔ async queue delivers in order and ends (8.5956ms)
+✔ task coach surfaces compact workspace source files when user omits filenames (29.3155ms)
+✔ delivery check flags ungrounded dates while allowing source dates, year+month-day combinations, and today (4.8206ms)
+✔ pptx inputs route to edge-evidence (4.2734ms)
+✔ task coach folds bulky leaf folders while keeping key workspace files visible (160.2829ms)
+✔ casual chat in a populated workspace neither projects unread files nor preloads office skills (8.2633ms)
+✔ MCP servers keep the shared mcpServers format and default to direct exposure (26.1099ms)
+✔ user skills join the built-in catalog under their own names (150.3782ms)
+✔ instructions and prompt templates are plain files the kernel reads (8.6677ms)
+✔ a run without user resources starts the kernel without MCP; configured ones are placed in its agent directory (204.0651ms)
+✔ the transcript keeps the model of the latest run and when that run started and ended (0.4691ms)
+✔ context usage keeps the measured window when the next turn switches models (0.4143ms)
+✔ auto mode lets skills read and write ordinary workspace files by absolute path, and asks for anything else (109.9818ms)
+✔ xlsx integrity checks flag errors, templates, and uncached formulas with disk/Buffer parity (52.2175ms)
+✔ delivery gate grounds dates from custom read skills and edge_workbook views without self-grounding writers (18.5972ms)
+✔ section-scoped limits with a filename (e.g. "Keep the 摘要 in report.docx under 100 字") do not bind to the whole file (16.2284ms)
+✔ explicitly scoped whole-file limits are enforced only on their target deliverable (14.6524ms)
+✔ multi-file prompts bind each character limit strictly to its own filename (11.6346ms)
+✔ multi-file phrasing variants, unconstrained siblings, and strictest-limit precedence (9.4148ms)
+✔ local inference deadline accepts positive millisecond counts (0.9631ms)
+✔ a stalled local response times out, releases its lease, and leaves streaming unaffected (847.8493ms)
+✔ parseJsonObject extracts the first balanced JSON object even with trailing text or braces (1.3761ms)
+✔ tokenizer handles Chinese, short 2-char terms, and English identifiers cleanly (76.9877ms)
+✔ defuddle extracts clean Markdown from noisy HTML pages (61.4918ms)
+✔ URL and IP guards block private networks, localhost, credentials, and non-HTTPS (3.7316ms)
+✔ canonicalRoot resolves macOS/OS temp aliases while scanLocalFolder blocks nested symlinks (104.1208ms)
+✔ KnowledgeStore persists sources, incremental docs, BM25 FTS5 search, notes, and topics (245.8895ms)
+✔ KnowledgeService end-to-end: upload, sample import, local Q&A, note/topic distillation, custom redaction preview, and isolated chat (579.995ms)
+﹣ Python helper extracts Office docs and exports deliverable-validated docx/xlsx when managed Python exists (0.5894ms) # Managed Python runtime not provisioned on this runner
+✔ pure-Node EML/MHTML indexing works without Python, groups threads, finds decisions, and computes general daily metrics (617.0627ms)
+✔ validateFacts drops hallucinated numbers and browser URL guard enforces safety without relaxing public SSRF (1.0133ms)
+✔ pluggable mail connector protocol discovers and ingests external sources cleanly (1038.1155ms)
+✔ LlamaRuntime reports actionable errors on unsupported targets and missing manifests with English localization (4.3241ms)
+✔ failed redaction remains fail-closed while preserving preview token for retry, single-doc filtering works, and English queries stay in English (534.5218ms)
+✔ KV options follow the selected adapters, runtime generation, and explicit settings (2.8268ms)
+✔ warmup requires both V8 dispatches on the selected device and remembers an engine Q8 downgrade (21.7931ms)
+✔ the edge gateway preserves sampling, output limits and tools for every turn (157.2743ms)
+✔ the stream guard ends text-only replies at the output cap (0.6388ms)
+✔ the gateway retries a stream that fails before its first bytes (11.1469ms)
+[local-model] spark-x2.6-1.7b device=Vulkan0 DSpark D3 启动失败，回退 draft does not fit
+[local-model] spark-x2.6-1.7b device=Vulkan0 selected=Vulkan0 driver=1660862 preferred=token32 layout=token32 swa=f16 dspark=off reason=none
+[local-model] spark-x2.6-1.7b token32 请求在输出前失败，回退至 q8
+[local-model] spark-x2.6-1.7b device=Vulkan0 selected=Vulkan0 driver=1660862 preferred=token32 layout=q8 swa=f16 dspark=off reason=V8 在输出前失败
+[local-model] DSpark D3 回退，所选设备、运行时或缓存布局未满足条件 Vulkan0
+✔ draft startup failure and an upstream failure fall back before releasing the model lease (153.8231ms)
+[local-model] DSpark 草稿已校验 spark-x2.6-1.7b
+[local-model] spark-x2.6-1.7b device=Vulkan0 selected=Vulkan0 driver=1660862 preferred=token32 layout=token32 swa=f16 dspark=D3 reason=none
+[local-model] DSpark D3 回退，生成加速已关闭 Vulkan0
+[local-model] spark-x2.6-1.7b device=Vulkan0 selected=Vulkan0 driver=1660862 preferred=token32 layout=token32 swa=f16 dspark=off reason=none
+[local-model] DSpark 草稿已校验 spark-x2.6-1.7b
+[local-model] spark-x2.6-1.7b device=Vulkan0 selected=Vulkan0 driver=1660862 preferred=token32 layout=token32 swa=f16 dspark=D3 reason=none
+✔ main download prepares the draft, while import waits for the independent download action (256.9891ms)
+✔ retry downloads a fresh asset after a complete transfer fails its checksum (6.3388ms)
+[local-model] spark-x2.6-1.7b device=Vulkan1 token32 启动失败，回退 warmup failed
+[local-model] spark-x2.6-1.7b device=Vulkan1 selected=Vulkan1 driver=42 preferred=token32 layout=q8 swa=f16 dspark=off reason=V8 启动或预热失败
+[local-model] spark-x2.6-1.7b device=Vulkan1 selected=Vulkan1 driver=42 preferred=token32 layout=q8 swa=f16 dspark=off reason=V8 启动或预热失败
+[local-model] spark-x2.6-1.7b device=Vulkan1 selected=Vulkan1 driver=43 preferred=token32 layout=token32 swa=f16 dspark=off reason=none
+[local-model] spark-x2.6-1.7b device=Vulkan1 token32 启动失败，回退 warmup failed
+[local-model] spark-x2.6-1.7b device=Vulkan1 q8 启动失败，回退 Q8 unsupported
+[local-model] spark-x2.6-1.7b device=Vulkan1 selected=Vulkan1 driver=42 preferred=token32 layout=default swa=default dspark=off reason=Q8 启动或预热失败
+[local-model] spark-x2.6-1.7b device=Vulkan1 token32 启动失败，回退 warmup failed
+[local-model] spark-x2.6-1.7b device=Vulkan1 selected=Vulkan1 driver=42 preferred=token32 layout=q8 swa=f16 dspark=off reason=V8 启动或预热失败
+[local-model] 无法读取设备能力，使用运行时默认缓存 probe failed
+[local-model] spark-x2.6-1.7b device=Vulkan1 selected=Vulkan1 driver=unknown preferred=default layout=default swa=default dspark=off reason=未探测到所选设备
+✔ selected GPU fallback survives restart and is reconsidered after a driver, runtime or settings change (20.0199ms)
+✔ an interrupted response after the first tool event is never replayed (4.3963ms)
+✔ first import auto-enables the local model with hardware-recommended settings (6.2576ms)
+✔ local-only stdio servers are absent from custom model configs and pinned to the run snapshot (251.3154ms)
+✔ a conversation exposed to a local-only server cannot be resumed on a custom model (1.8075ms)
+✔ optional stdio library handles root aliases, nested links and scoped lookups (5556.9557ms)
+✔ first download prefers a non-system drive and a manual system drive selection persists (25.0677ms)
+✔ a single-drive computer downloads to the data directory and remembers it (10.3201ms)
+✔ legacy models and partials stay readable until a user moves them (113.5412ms)
+✔ macOS prefers separately mounted storage over the startup APFS container (0.4616ms)
+✔ Windows prefers volumes other than the actual system volume (0.1521ms)
+✔ the user may explicitly select the system drive before downloading (9.6283ms)
+✔ Office bytes and on-disk files have identical validation outcomes (147.4023ms)
+✔ resolves the configured chat endpoint and binds protocol, endpoint, model and key (41.6319ms)
+✔ a normal chat profile does not send an entities or chat probe (0.2373ms)
+✔ checks the configured endpoint by sending one synthetic request with server-side auth (37.8279ms)
+✔ does not follow redirects to another service or fall back to chat completions (8.5316ms)
+✔ classifies protocol, credentials, model identity and transport failures (2.2427ms)
+✔ validates the Unicode code point limit and formats before launching (5.0429ms)
+✔ returns busy during chat or in-flight work and reuses the process (1.708ms)
+✔ times out a stopped worker and permits a new worker for a retry (22.7129ms)
+✔ rejects malformed worker responses and resolves pending requests on close (1.4368ms)
+✔ reuses the configured API model and applies the pure-model limit on either backend (1.9997ms)
+✔ fails closed before forwarding source when the configured API lacks span support (0.5895ms)
+✔ reuses the main app base and the app-data model package when advanced paths are empty (272.6058ms)
+✔ prepares the shared privacy environment before accepting a submission (1.2891ms)
+✔ retries a failed environment setup without sending a text request (0.7233ms)
+✔ streams request-scoped stages and returns actual redaction timing separately (2.165ms)
+✔ default privacy package catalog pins all required ModelScope assets with valid SHA-256 (1.0022ms)
+✔ downloads, verifies SHA-256, atomically publishes, and removes the privacy model package (130.4173ms)
+✔ fails closed on checksum mismatch and never publishes a corrupt model package (32.5928ms)
+✔ resumes large weight files via HTTP Range after transient interruption (276.9604ms)
+✔ auto-reuses a matching local ModelScope cache without network traffic (25.3406ms)
+✔ detects managed native runtime readiness per platform (14.0535ms)
+✔ shares managed interpreter and cache while retaining a distinct venv and lock marker (232.389ms)
+✔ preparation timeout cancels uv and a later prepare gets its own timer (2171.4526ms)
+✔ parent abort cancels preparation even when its optional timeout is disabled (3.1483ms)
+✔ ignores a PyPI simple index mistakenly configured as UV_PYTHON_INSTALL_MIRROR (146.7877ms)
+✔ snapshot copies the live turn and retires stale interactions after restart (1.1139ms)
+✔ a reconnect merges overlapping snapshots, guards against late responses and never sends (12.0914ms)
+✔ watchMemory ignores a late process listing callback after stop() (20.8018ms)
+✔ a privacy worker spawn failure settles the worker and close() resolves (79.0019ms)
+✔ run limit verdicts cover steps and cumulative tokens with generous defaults (0.9337ms)
+✔ a streaming response is stopped at the wall-time ceiling and reported as a failed run (10335.0057ms)
+✔ a multi-turn tool loop trips the step limit even when the provider emits no usage (1377.6756ms)
+✔ a normal final answer on the last allowed step succeeds instead of tripping the step limit (6835.8568ms)
+✔ a tool call on the last allowed step trips the step limit because another turn is required (1159.239ms)
+✔ completed model turns are not double-counted when the provider also reports usage (1121.3998ms)
+✔ wall budget starts after shared Python preparation completes and still enforces the execution cap (868.3646ms)
+✔ resolveRuntimeDownload picks mirror baseUrl, GitHub API with token, or public release URL (1.1587ms)
+✔ verifyArchiveSha256 rejects unpinned or mismatched digests (0.6863ms)
+✔ packageLocalModel and fetchLocalModel verify archive and manifest end-to-end (336.8544ms)
+[local-model-runtime] 下载源码包 example/SparkACEHarness/engine.tar.gz
+[local-model-runtime] 下载源码包 example/SparkACEHarness/engine.tar.gz
+[local-model-runtime] 源码包 SHA-256 校验通过 engine.tar.gz
+[local-model-runtime] 源码包 SHA-256 校验通过 engine.tar.gz
+✔ the fixed engine archive is verified before caching, and a verified cache rebuilds the source (77.965ms)
+ℹ tests 103
+ℹ suites 0
+ℹ pass 102
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 1
+ℹ todo 0
+ℹ duration_ms 28619.8832
+test_exit=0
