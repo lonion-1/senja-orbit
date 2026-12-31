@@ -1,0 +1,10 @@
+The SparkACEHarness web interface is running
+
+  http://127.0.0.1:8765/auth?token=REDACTED
+
+Keep this link private. It works only for this launch. Press Ctrl+C to exit.
+[local-model] DSpark D3 回退，所选设备、运行时或缓存布局未满足条件 none
+[local-model] 0.00.865.022 I llama_context: token32 unavailable for context, cache types, or layer placement; using ordinary KV
+[local-model] 0.01.823.928 I llama_kv_cache:        CPU KV buffer size =  3584.00 MiB
+[local-model] 0.01.835.422 I llama_kv_cache:        CPU KV buffer size =    42.00 MiB
+[local-model] spark-x2.6-1.7b device=CPU selected=none driver=unknown preferred=default layout=default swa=default dspark=off reason=CPU 模式

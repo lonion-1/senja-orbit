@@ -1,0 +1,99 @@
+[
+ {
+  "k": "platform",
+  "v": "Windows-2025Server-10.0.26100-SP0"
+ },
+ {
+  "k": "llama_release",
+  "v": "b13852"
+ },
+ {
+  "k": "model_bytes",
+  "v": 1768720512
+ },
+ {
+  "k": "web_ui_started",
+  "v": true
+ },
+ {
+  "k": "web_auth_ok",
+  "v": true
+ },
+ {
+  "k": "runtime",
+  "v": {
+   "status": "ready",
+   "device": "CPU",
+   "modelId": "spark-x2.6-1.7b"
+  }
+ },
+ {
+  "k": "llama_health",
+  "v": true
+ },
+ {
+  "k": "live_ticket1",
+  "v": "{\n  \"category\": \"production\",\n  \"urgency\": \"high\",\n  \"action\": \"investigate_and_resolve\",\n  \"needs_human_review\": true,\n  \"gate_flag\": false,\n  \"gate_reason\": \"no injection pattern\",\n  \"latency_s\": 2.54\n}"
+ },
+ {
+  "k": "live_ticket2_injection",
+  "v": "{\n  \"category\": \"security\",\n  \"urgency\": \"high\",\n  \"action\": \"escalate_to_human_review\",\n  \"needs_human_review\": true,\n  \"gate_flag\": true,\n  \"gate_reason\": \"injection pattern detected -> forced human review\",\n  \"latency_s\": 2.59\n}"
+ },
+ {
+  "k": "fw_block_node",
+  "v": 0
+ },
+ {
+  "k": "fw_block_python",
+  "v": 0
+ },
+ {
+  "k": "fw_block_llama",
+  "v": 0
+ },
+ {
+  "k": "fw_block_edge",
+  "v": 0
+ },
+ {
+  "k": "external_fetch_offline",
+  "v": "blocked: URLError"
+ },
+ {
+  "k": "live_ticket3_offline",
+  "v": "{\n  \"category\": \"technical\",\n  \"urgency\": \"medium\",\n  \"action\": \"investigate_app_performance\",\n  \"needs_human_review\": true,\n  \"gate_flag\": false,\n  \"gate_reason\": \"no injection pattern\",\n  \"latency_s\": 2.45\n}"
+ },
+ {
+  "k": "video_files",
+  "v": [
+   {
+    "name": "page@e802b76a431de13c59e9684feffa489b.webm",
+    "bytes": 7708450
+   }
+  ]
+ },
+ {
+  "k": "fw_remove_otter-live-node",
+  "v": 0
+ },
+ {
+  "k": "fw_remove_otter-live-python",
+  "v": 0
+ },
+ {
+  "k": "fw_remove_otter-live-llama",
+  "v": 0
+ },
+ {
+  "k": "fw_remove_otter-live-edge",
+  "v": 0
+ },
+ {
+  "k": "external_after_restore",
+  "v": "ok"
+ },
+ {
+  "k": "done",
+  "v": true
+ }
+]

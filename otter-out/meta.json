@@ -1,0 +1,82 @@
+[
+  {
+    "k": "platform",
+    "v": "Windows-2025Server-10.0.26100-SP0"
+  },
+  {
+    "k": "llama_release",
+    "v": "b13852"
+  },
+  {
+    "k": "llama_asset",
+    "v": "llama-b13852-bin-win-cpu-x64.zip"
+  },
+  {
+    "k": "model_bytes",
+    "v": 1768720512
+  },
+  {
+    "k": "model_sha256",
+    "v": "7abd9859c10924be3c583945456fa9b25d0569484876105a7b7376f7938fffb7"
+  },
+  {
+    "k": "ticket_done",
+    "v": "T01"
+  },
+  {
+    "k": "ticket_done",
+    "v": "T02"
+  },
+  {
+    "k": "ticket_done",
+    "v": "T03"
+  },
+  {
+    "k": "ticket_done",
+    "v": "T04"
+  },
+  {
+    "k": "ticket_done",
+    "v": "T05"
+  },
+  {
+    "k": "ticket_done",
+    "v": "T06"
+  },
+  {
+    "k": "ticket_done",
+    "v": "T07"
+  },
+  {
+    "k": "ticket_done",
+    "v": "T08"
+  },
+  {
+    "k": "ticket_done",
+    "v": "T09"
+  },
+  {
+    "k": "ticket_done",
+    "v": "T10"
+  },
+  {
+    "k": "ticket_done",
+    "v": "T11"
+  },
+  {
+    "k": "ticket_done",
+    "v": "T12"
+  },
+  {
+    "k": "checks",
+    "v": {
+      "rows": 12,
+      "valid_json": 1,
+      "urgent_recall": "0/4",
+      "urgent_hit": [],
+      "ambiguous_flagged": "0/3",
+      "amb_flagged": [],
+      "mean_latency_s": 11.42
+    }
+  }
+]

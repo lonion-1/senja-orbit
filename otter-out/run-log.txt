@@ -1,0 +1,23 @@
+step platform
+step llama_release
+step model_bytes
+step web_ui_started
+step web_auth_ok
+step runtime
+step llama_health
+step live_ticket1
+step live_ticket2_injection
+step fw_block_node
+step fw_block_python
+step fw_block_llama
+step fw_block_edge
+step external_fetch_offline
+step live_ticket3_offline
+step video_files
+step fw_remove_otter-live-node
+step fw_remove_otter-live-python
+step fw_remove_otter-live-llama
+step fw_remove_otter-live-edge
+step external_after_restore
+step done
+run_exit=0
