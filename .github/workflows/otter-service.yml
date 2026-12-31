@@ -1,0 +1,46 @@
+name: Otter Service
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: windows-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: prepare
+        shell: pwsh
+        run: |
+          corepack enable
+          corepack prepare pnpm@11.5.2 --activate
+          git clone --depth 1 https://github.com/XHToken/spark-ace-harness.git harness
+          git -C harness rev-parse HEAD | Out-File -Encoding utf8 otter-out-harness-commit.txt
+          cd harness
+          pnpm install --frozen-lockfile --ignore-scripts
+          pnpm test > ../otter-out-harness-test.txt 2>&1
+          echo "harness_test_exit=$LASTEXITCODE" >> ../otter-out-harness-test.txt
+          exit 0
+      - name: run
+        shell: pwsh
+        run: python otter/run.py
+      - name: publish
+        if: always()
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force otter-out | Out-Null
+          Move-Item -Force otter-out-harness-commit.txt otter-out/ -ErrorAction SilentlyContinue
+          Move-Item -Force otter-out-harness-test.txt otter-out/ -ErrorAction SilentlyContinue
+          git config user.name "otter"
+          git config user.email "otter@users.noreply.github.com"
+          git add otter-out
+          git commit -m "otter: run output" || echo "nothing"
+          git push || echo "push failed"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: otter-out
+          path: otter-out
