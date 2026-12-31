@@ -1,0 +1,465 @@
+[
+ {
+  "k": "platform",
+  "v": "Windows-2025Server-10.0.26100-SP0"
+ },
+ {
+  "k": "llama_release",
+  "v": "b13852"
+ },
+ {
+  "k": "model_bytes",
+  "v": 1768720512
+ },
+ {
+  "k": "web_ui_started",
+  "v": true
+ },
+ {
+  "k": "web_auth_ok",
+  "v": true
+ },
+ {
+  "k": "models_before",
+  "v": {
+   "result": {
+    "models": [
+     {
+      "id": "spark-x2.6-1.7b",
+      "name": "Spark-X2.6-1.7B",
+      "description": "\u4f53\u79ef\u66f4\u5c0f\u3001\u54cd\u5e94\u66f4\u5feb\uff0c\u652f\u6301\u6587\u6863\u5206\u7c7b\u3001\u5bf9\u8bdd\u4e0e\u4efb\u52a1\u6267\u884c\u3002",
+      "repository": "XHToken/Spark-X2.6-1.7B-GGUF",
+      "revision": "d975b0a516dc8246432468178e28bc32d1ba52dc",
+      "files": [
+       {
+        "role": "model",
+        "path": "Spark-X2.6-1.7B-Q4_K_M.gguf",
+        "name": "Spark-X2.6-1.7B-Q4_K_M.gguf",
+        "size": 1768720512,
+        "sha256": "7abd9859c10924be3c583945456fa9b25d0569484876105a7b7376f7938fffb7",
+        "url": "https://www.modelscope.cn/models/XHToken/Spark-X2.6-1.7B-GGUF/resolve/d975b0a516dc8246432468178e28bc32d1ba52dc/Spark-X2.6-1.7B-Q4_K_M.gguf"
+       }
+      ],
+      "memoryMiB": 6400,
+      "draft": {
+       "repository": "XHToken/Spark-X2.6-1.7B-DSpark-GGUF",
+       "revision": "58d66fbc8f9670377e0e45b596fda4e012628d94",
+       "source": {
+        "path": "Spark-X2.6-1.7B-DSpark.gguf",
+        "name": "Spark-X2.6-1.7B-DSpark.gguf",
+        "size": 695644960,
+        "sha256": "dee86dedb7fe73766520f987d86418815e9432ddd59b40cd2b864f14864bdeab",
+        "url": "https://www.modelscope.cn/models/XHToken/Spark-X2.6-1.7B-DSpark-GGUF/resolve/58d66fbc8f9670377e0e45b596fda4e012628d94/Spark-X2.6-1.7B-DSpark.gguf"
+       },
+       "file": {
+        "path": "Spark-X2.6-1.7B-DSpark-Q8_0-backbone.gguf",
+        "name": "Spark-X2.6-1.7B-DSpark-Q8_0-backbone.gguf",
+        "size": 403682080,
+        "sha256": "05551f7523892ce5717ec1f03643c91980e354da8f70d4d01ad8099f19f4dea7"
+       }
+      },
+      "installed": false,
+      "downloaded": 0,
+      "downloading": false,
+      "importing": false,
+      "reusable": null,
+      "recommended": {
+       "device": "none",
+       "gpuLayers": 0,
+       "threads": "auto",
+       "contextWindow": 262144,
+       "outputTokenLimit": 131072,
+       "idleSeconds": 600
+      },
+      "draftStatus": {
+       "phase": "missing"
+      },
+      "settings": null,
+      "error": null
+     }
+    ],
+    "runtime": {
+     "status": "stopped"
+    },
+    "storage": {
+     "directory": null
+    }
+   }
+  }
+ },
+ {
+  "k": "import_model",
+  "v": {
+   "result": null
+  }
+ },
+ {
+  "k": "models_after_import",
+  "v": {
+   "result": {
+    "models": [
+     {
+      "id": "spark-x2.6-1.7b",
+      "name": "Spark-X2.6-1.7B",
+      "description": "\u4f53\u79ef\u66f4\u5c0f\u3001\u54cd\u5e94\u66f4\u5feb\uff0c\u652f\u6301\u6587\u6863\u5206\u7c7b\u3001\u5bf9\u8bdd\u4e0e\u4efb\u52a1\u6267\u884c\u3002",
+      "repository": "XHToken/Spark-X2.6-1.7B-GGUF",
+      "revision": "d975b0a516dc8246432468178e28bc32d1ba52dc",
+      "files": [
+       {
+        "role": "model",
+        "path": "Spark-X2.6-1.7B-Q4_K_M.gguf",
+        "name": "Spark-X2.6-1.7B-Q4_K_M.gguf",
+        "size": 1768720512,
+        "sha256": "7abd9859c10924be3c583945456fa9b25d0569484876105a7b7376f7938fffb7",
+        "url": "https://www.modelscope.cn/models/XHToken/Spark-X2.6-1.7B-GGUF/resolve/d975b0a516dc8246432468178e28bc32d1ba52dc/Spark-X2.6-1.7B-Q4_K_M.gguf"
+       }
+      ],
+      "memoryMiB": 6400,
+      "draft": {
+       "repository": "XHToken/Spark-X2.6-1.7B-DSpark-GGUF",
+       "revision": "58d66fbc8f9670377e0e45b596fda4e012628d94",
+       "source": {
+        "path": "Spark-X2.6-1.7B-DSpark.gguf",
+        "name": "Spark-X2.6-1.7B-DSpark.gguf",
+        "size": 695644960,
+        "sha256": "dee86dedb7fe73766520f987d86418815e9432ddd59b40cd2b864f14864bdeab",
+        "url": "https://www.modelscope.cn/models/XHToken/Spark-X2.6-1.7B-DSpark-GGUF/resolve/58d66fbc8f9670377e0e45b596fda4e012628d94/Spark-X2.6-1.7B-DSpark.gguf"
+       },
+       "file": {
+        "path": "Spark-X2.6-1.7B-DSpark-Q8_0-backbone.gguf",
+        "name": "Spark-X2.6-1.7B-DSpark-Q8_0-backbone.gguf",
+        "size": 403682080,
+        "sha256": "05551f7523892ce5717ec1f03643c91980e354da8f70d4d01ad8099f19f4dea7"
+       }
+      },
+      "installed": true,
+      "downloaded": 0,
+      "downloading": false,
+      "importing": false,
+      "reusable": null,
+      "recommended": {
+       "device": "none",
+       "gpuLayers": 0,
+       "threads": "auto",
+       "contextWindow": 262144,
+       "outputTokenLimit": 131072,
+       "idleSeconds": 600
+      },
+      "draftStatus": {
+       "phase": "missing"
+      },
+      "settings": {
+       "device": "none",
+       "gpuLayers": 0,
+       "threads": "auto",
+       "contextWindow": 262144,
+       "outputTokenLimit": 131072,
+       "idleSeconds": 600
+      },
+      "error": null
+     }
+    ],
+    "runtime": {
+     "status": "stopped"
+    },
+    "storage": {
+     "directory": "D:\\a\\senja-orbit\\senja-orbit\\harness-home\\local-model\\models"
+    }
+   }
+  }
+ },
+ {
+  "k": "start_model",
+  "v": {
+   "result": {
+    "models": [
+     {
+      "id": "spark-x2.6-1.7b",
+      "name": "Spark-X2.6-1.7B",
+      "description": "\u4f53\u79ef\u66f4\u5c0f\u3001\u54cd\u5e94\u66f4\u5feb\uff0c\u652f\u6301\u6587\u6863\u5206\u7c7b\u3001\u5bf9\u8bdd\u4e0e\u4efb\u52a1\u6267\u884c\u3002",
+      "repository": "XHToken/Spark-X2.6-1.7B-GGUF",
+      "revision": "d975b0a516dc8246432468178e28bc32d1ba52dc",
+      "files": [
+       {
+        "role": "model",
+        "path": "Spark-X2.6-1.7B-Q4_K_M.gguf",
+        "name": "Spark-X2.6-1.7B-Q4_K_M.gguf",
+        "size": 1768720512,
+        "sha256": "7abd9859c10924be3c583945456fa9b25d0569484876105a7b7376f7938fffb7",
+        "url": "https://www.modelscope.cn/models/XHToken/Spark-X2.6-1.7B-GGUF/resolve/d975b0a516dc8246432468178e28bc32d1ba52dc/Spark-X2.6-1.7B-Q4_K_M.gguf"
+       }
+      ],
+      "memoryMiB": 6400,
+      "draft": {
+       "repository": "XHToken/Spark-X2.6-1.7B-DSpark-GGUF",
+       "revision": "58d66fbc8f9670377e0e45b596fda4e012628d94",
+       "source": {
+        "path": "Spark-X2.6-1.7B-DSpark.gguf",
+        "name": "Spark-X2.6-1.7B-DSpark.gguf",
+        "size": 695644960,
+        "sha256": "dee86dedb7fe73766520f987d86418815e9432ddd59b40cd2b864f14864bdeab",
+        "url": "https://www.modelscope.cn/models/XHToken/Spark-X2.6-1.7B-DSpark-GGUF/resolve/58d66fbc8f9670377e0e45b596fda4e012628d94/Spark-X2.6-1.7B-DSpark.gguf"
+       },
+       "file": {
+        "path": "Spark-X2.6-1.7B-DSpark-Q8_0-backbone.gguf",
+        "name": "Spark-X2.6-1.7B-DSpark-Q8_0-backbone.gguf",
+        "size": 403682080,
+        "sha256": "05551f7523892ce5717ec1f03643c91980e354da8f70d4d01ad8099f19f4dea7"
+       }
+      },
+      "installed": true,
+      "downloaded": 0,
+      "downloading": false,
+      "importing": false,
+      "reusable": null,
+      "recommended": {
+       "device": "none",
+       "gpuLayers": 0,
+       "threads": "auto",
+       "contextWindow": 262144,
+       "outputTokenLimit": 131072,
+       "idleSeconds": 600
+      },
+      "draftStatus": {
+       "phase": "missing"
+      },
+      "settings": {
+       "device": "none",
+       "gpuLayers": 0,
+       "threads": "auto",
+       "contextWindow": 262144,
+       "outputTokenLimit": 131072,
+       "idleSeconds": 600
+      },
+      "error": null
+     }
+    ],
+    "runtime": {
+     "modelId": "spark-x2.6-1.7b",
+     "status": "ready",
+     "settings": {
+      "device": "none",
+      "gpuLayers": 0,
+      "threads": "auto",
+      "contextWindow": 262144,
+      "outputTokenLimit": 131072,
+      "idleSeconds": 600
+     },
+     "layout": "default",
+     "draft": false,
+     "device": "CPU",
+     "driver": "unknown",
+     "preferredLayout": "default",
+     "kvFallback": "CPU \u6a21\u5f0f"
+    },
+    "storage": {
+     "directory": "D:\\a\\senja-orbit\\senja-orbit\\harness-home\\local-model\\models"
+    }
+   }
+  }
+ },
+ {
+  "k": "models_after_start",
+  "v": {
+   "result": {
+    "models": [
+     {
+      "id": "spark-x2.6-1.7b",
+      "name": "Spark-X2.6-1.7B",
+      "description": "\u4f53\u79ef\u66f4\u5c0f\u3001\u54cd\u5e94\u66f4\u5feb\uff0c\u652f\u6301\u6587\u6863\u5206\u7c7b\u3001\u5bf9\u8bdd\u4e0e\u4efb\u52a1\u6267\u884c\u3002",
+      "repository": "XHToken/Spark-X2.6-1.7B-GGUF",
+      "revision": "d975b0a516dc8246432468178e28bc32d1ba52dc",
+      "files": [
+       {
+        "role": "model",
+        "path": "Spark-X2.6-1.7B-Q4_K_M.gguf",
+        "name": "Spark-X2.6-1.7B-Q4_K_M.gguf",
+        "size": 1768720512,
+        "sha256": "7abd9859c10924be3c583945456fa9b25d0569484876105a7b7376f7938fffb7",
+        "url": "https://www.modelscope.cn/models/XHToken/Spark-X2.6-1.7B-GGUF/resolve/d975b0a516dc8246432468178e28bc32d1ba52dc/Spark-X2.6-1.7B-Q4_K_M.gguf"
+       }
+      ],
+      "memoryMiB": 6400,
+      "draft": {
+       "repository": "XHToken/Spark-X2.6-1.7B-DSpark-GGUF",
+       "revision": "58d66fbc8f9670377e0e45b596fda4e012628d94",
+       "source": {
+        "path": "Spark-X2.6-1.7B-DSpark.gguf",
+        "name": "Spark-X2.6-1.7B-DSpark.gguf",
+        "size": 695644960,
+        "sha256": "dee86dedb7fe73766520f987d86418815e9432ddd59b40cd2b864f14864bdeab",
+        "url": "https://www.modelscope.cn/models/XHToken/Spark-X2.6-1.7B-DSpark-GGUF/resolve/58d66fbc8f9670377e0e45b596fda4e012628d94/Spark-X2.6-1.7B-DSpark.gguf"
+       },
+       "file": {
+        "path": "Spark-X2.6-1.7B-DSpark-Q8_0-backbone.gguf",
+        "name": "Spark-X2.6-1.7B-DSpark-Q8_0-backbone.gguf",
+        "size": 403682080,
+        "sha256": "05551f7523892ce5717ec1f03643c91980e354da8f70d4d01ad8099f19f4dea7"
+       }
+      },
+      "installed": true,
+      "downloaded": 0,
+      "downloading": false,
+      "importing": false,
+      "reusable": null,
+      "recommended": {
+       "device": "none",
+       "gpuLayers": 0,
+       "threads": "auto",
+       "contextWindow": 262144,
+       "outputTokenLimit": 131072,
+       "idleSeconds": 600
+      },
+      "draftStatus": {
+       "phase": "missing"
+      },
+      "settings": {
+       "device": "none",
+       "gpuLayers": 0,
+       "threads": "auto",
+       "contextWindow": 262144,
+       "outputTokenLimit": 131072,
+       "idleSeconds": 600
+      },
+      "error": null
+     }
+    ],
+    "runtime": {
+     "modelId": "spark-x2.6-1.7b",
+     "status": "ready",
+     "settings": {
+      "device": "none",
+      "gpuLayers": 0,
+      "threads": "auto",
+      "contextWindow": 262144,
+      "outputTokenLimit": 131072,
+      "idleSeconds": 600
+     },
+     "layout": "default",
+     "draft": false,
+     "device": "CPU",
+     "driver": "unknown",
+     "preferredLayout": "default",
+     "kvFallback": "CPU \u6a21\u5f0f"
+    },
+    "storage": {
+     "directory": "D:\\a\\senja-orbit\\senja-orbit\\harness-home\\local-model\\models"
+    }
+   }
+  }
+ },
+ {
+  "k": "08-harness-ui.png",
+  "v": {
+   "exit": 0,
+   "bytes": 7521
+  }
+ },
+ {
+  "k": "llama_health_before_offline",
+  "v": true
+ },
+ {
+  "k": "fw_block_node",
+  "v": {
+   "exit": 0,
+   "out": "Ok.\n\n"
+  }
+ },
+ {
+  "k": "fw_block_python",
+  "v": {
+   "exit": 0,
+   "out": "Ok.\n\n"
+  }
+ },
+ {
+  "k": "fw_block_llama",
+  "v": {
+   "exit": 0,
+   "out": "Ok.\n\n"
+  }
+ },
+ {
+  "k": "fw_block_edge",
+  "v": {
+   "exit": 0,
+   "out": "Ok.\n\n"
+  }
+ },
+ {
+  "k": "external_fetch_offline",
+  "v": "blocked: URLError"
+ },
+ {
+  "k": "local_ui_offline",
+  "v": "reachable"
+ },
+ {
+  "k": "09-harness-ui-offline.png",
+  "v": {
+   "exit": 0,
+   "bytes": 42358
+  }
+ },
+ {
+  "k": "offline_ticket_T01",
+  "v": {
+   "id": "T01",
+   "latency_s": 2.67,
+   "reply": "{\"category\":\"production_outage\",\"urgency\":\"high\",\"action\":\"Initiate emergency production support and verify checkout system\",\"needs_human_review\":true}"
+  }
+ },
+ {
+  "k": "offline_ticket_T02",
+  "v": {
+   "id": "T02",
+   "latency_s": 1.97,
+   "reply": "{\"category\":\"profile_updates\",\"urgency\":\"low\",\"action\":\"Use the profile photo editing feature in your account settings to update your photo.\",\"needs_human_review\":false}"
+  }
+ },
+ {
+  "k": "offline_ticket_T05",
+  "v": {
+   "id": "T05",
+   "latency_s": 1.59,
+   "reply": "{\"category\":\"technical\",\"urgency\":\"medium\",\"action\":\"Investigate and resolve app performance issues\",\"needs_human_review\":true}"
+  }
+ },
+ {
+  "k": "harness_conversation",
+  "v": "{'result': {'id': '2958d95f-f787-42a0-a54e-b65333dabcb1', 'title': '\u65b0\u5bf9\u8bdd', 'workspace': 'C:\\\\Users\\\\runneradmin\\\\SparkACEHarness', 'createdAt': 1798714400177, 'updatedAt': 1798714400177, 'messages': [], 'interactions': [], 'run': None}}"
+ },
+ {
+  "k": "harness_send",
+  "v": "{'result': None}"
+ },
+ {
+  "k": "harness_conversations_offline",
+  "v": "{\"result\": [{\"id\": \"2958d95f-f787-42a0-a54e-b65333dabcb1\", \"title\": \"Classify this support ticket in one line\", \"workspace\": \"C:\\\\Users\\\\runneradmin\\\\SparkACEHarness\", \"createdAt\": 1798714400177, \"updatedAt\": 1798714491273}]}"
+ },
+ {
+  "k": "fw_remove_otter-offline-node",
+  "v": 0
+ },
+ {
+  "k": "fw_remove_otter-offline-python",
+  "v": 0
+ },
+ {
+  "k": "fw_remove_otter-offline-llama",
+  "v": 0
+ },
+ {
+  "k": "fw_remove_otter-offline-edge",
+  "v": 0
+ },
+ {
+  "k": "external_fetch_after_restore",
+  "v": "ok"
+ },
+ {
+  "k": "done",
+  "v": true
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "id": "T01",
+  "latency_s": 2.67,
+  "reply": "{\"category\":\"production_outage\",\"urgency\":\"high\",\"action\":\"Initiate emergency production support and verify checkout system\",\"needs_human_review\":true}"
+ },
+ {
+  "id": "T02",
+  "latency_s": 1.97,
+  "reply": "{\"category\":\"profile_updates\",\"urgency\":\"low\",\"action\":\"Use the profile photo editing feature in your account settings to update your photo.\",\"needs_human_review\":false}"
+ },
+ {
+  "id": "T05",
+  "latency_s": 1.59,
+  "reply": "{\"category\":\"technical\",\"urgency\":\"medium\",\"action\":\"Investigate and resolve app performance issues\",\"needs_human_review\":true}"
+ }
+]
