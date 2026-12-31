@@ -1,0 +1,59 @@
+name: Otter Service
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: windows-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - name: prepare
+        continue-on-error: true
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force otter-out | Out-Null
+          corepack enable
+          corepack prepare pnpm@11.5.2 --activate
+          git clone --depth 1 https://github.com/XHToken/spark-ace-harness.git harness
+          git -C harness rev-parse HEAD | Out-File -Encoding utf8 otter-out/harness-commit.txt
+          cd harness
+          pnpm install --frozen-lockfile --ignore-scripts > ../otter-out/harness-install.txt 2>&1
+          echo "install_exit=$LASTEXITCODE" >> ../otter-out/harness-install.txt
+          node scripts/fetch-runtimes.mjs --allow-missing-chat-runtime > ../otter-out/fetch-runtimes.txt 2>&1
+          echo "fetch_exit=$LASTEXITCODE" >> ../otter-out/fetch-runtimes.txt
+          pnpm build > ../otter-out/harness-build.txt 2>&1
+          echo "build_exit=$LASTEXITCODE" >> ../otter-out/harness-build.txt
+          exit 0
+      - name: run
+        continue-on-error: true
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force otter-out | Out-Null
+          pip install playwright -q
+          python otter/live_video.py > otter-out/run-log.txt 2>&1
+          echo "run_exit=$LASTEXITCODE" >> otter-out/run-log.txt
+          exit 0
+      - name: publish
+        if: always()
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force otter-out | Out-Null
+          Get-Date -Format o | Out-File -Encoding utf8 otter-out/stamp.txt
+          git config user.name "otter"
+          git config user.email "otter@users.noreply.github.com"
+          git checkout --orphan otter-out4-branch
+          git reset
+          git add otter-out
+          git commit -m "otter: run output"
+          git push --force origin HEAD:otter-out4
+          exit 0
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: otter-out
+          path: otter-out
