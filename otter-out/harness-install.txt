@@ -1,0 +1,18 @@
+Scope: all 3 workspace projects
+? Verifying lockfile against supply-chain policies (348 entries)...
+✓ Lockfile passes supply-chain policies (348 entries in 1.5s)
+Lockfile is up to date, resolution step is skipped
+Progress: resolved 1, reused 0, downloaded 0, added 0
+Packages: +322
+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+Progress: resolved 322, reused 0, downloaded 14, added 0
+Progress: resolved 322, reused 0, downloaded 52, added 12
+Progress: resolved 322, reused 0, downloaded 80, added 18
+Progress: resolved 322, reused 0, downloaded 102, added 23
+Progress: resolved 322, reused 0, downloaded 152, added 36
+Progress: resolved 322, reused 0, downloaded 264, added 76
+Progress: resolved 322, reused 0, downloaded 322, added 133
+Progress: resolved 322, reused 0, downloaded 322, added 322, done
+
+Done in 11.4s using pnpm v11.5.2
+install_exit=0

@@ -1,0 +1,20 @@
+step platform
+step llama_release
+step llama_asset
+step model_bytes
+step model_sha256
+step ticket_done
+step ticket_done
+step ticket_done
+step ticket_done
+step ticket_done
+step ticket_done
+step ticket_done
+step ticket_done
+step ticket_done
+step ticket_done
+step ticket_done
+step ticket_done
+step checks
+done
+run_exit=0

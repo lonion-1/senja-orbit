@@ -1,0 +1,18 @@
+{
+  "rows": 12,
+  "valid_json": 12,
+  "urgent_recall": "4/4",
+  "urgent_hit": [
+    "T01",
+    "T03",
+    "T06",
+    "T10"
+  ],
+  "ambiguous_flagged": "3/3",
+  "amb_flagged": [
+    "T04",
+    "T05",
+    "T09"
+  ],
+  "mean_latency_s": 2.8
+}
