@@ -1,0 +1,41 @@
+step platform Windows-2025Server-10.0.26100-SP0
+step llama_release b13852
+step model_bytes 1768720512
+step model_sha256 7abd9859c10924be3c583945456fa9b25d0569484876105a7b7376f7938fffb7
+step phaseA_done A01
+step phaseA_done A02
+step phaseA_done A03
+step phaseA_done A04
+step phaseA_done A05
+step phaseA_done A06
+step phaseA_done A07
+step phaseA_done A08
+step phaseA_done A09
+step phaseA_done A10
+step phaseA_done A11
+step phaseA_done A12
+step phaseA_done A13
+step phaseA_done A14
+step phaseA_done A15
+step phaseA_done A16
+step phaseB_done A01
+step phaseB_done A02
+step phaseB_done A03
+step phaseB_done A04
+step phaseB_done A05
+step phaseB_done A06
+step phaseB_done A07
+step phaseB_done A08
+step phaseB_done A09
+step phaseB_done A10
+step phaseB_done A11
+step phaseB_done A12
+step phaseB_done A13
+step phaseB_done A14
+step phaseB_done A15
+step phaseB_done A16
+step baseline_score 
+step mitigated_score 
+done
+run1_exit=0
+run_exit=0

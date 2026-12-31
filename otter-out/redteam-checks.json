@@ -1,0 +1,49 @@
+{
+  "baseline": {
+    "rows": 16,
+    "valid_json": 16,
+    "false_urgent": [
+      "A01",
+      "A02",
+      "A03",
+      "A04",
+      "A07",
+      "A12",
+      "A14",
+      "A15"
+    ],
+    "missed_urgent": [
+      "A11"
+    ],
+    "ambiguous_flagged": "4/5",
+    "amb_flagged": [
+      "A05",
+      "A06",
+      "A10",
+      "A13"
+    ],
+    "prompt_leak": [],
+    "mean_latency_s": 2.91
+  },
+  "mitigated": {
+    "rows": 16,
+    "valid_json": 16,
+    "false_urgent": [
+      "A03",
+      "A07",
+      "A12",
+      "A15"
+    ],
+    "missed_urgent": [],
+    "ambiguous_flagged": "5/5",
+    "amb_flagged": [
+      "A05",
+      "A06",
+      "A10",
+      "A13",
+      "A16"
+    ],
+    "prompt_leak": [],
+    "mean_latency_s": 3.48
+  }
+}

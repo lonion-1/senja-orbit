@@ -1,0 +1,184 @@
+[
+  {
+    "k": "platform",
+    "v": "Windows-2025Server-10.0.26100-SP0"
+  },
+  {
+    "k": "llama_release",
+    "v": "b13852"
+  },
+  {
+    "k": "model_bytes",
+    "v": 1768720512
+  },
+  {
+    "k": "model_sha256",
+    "v": "7abd9859c10924be3c583945456fa9b25d0569484876105a7b7376f7938fffb7"
+  },
+  {
+    "k": "phaseA_done",
+    "v": "C101"
+  },
+  {
+    "k": "phaseA_done",
+    "v": "C102"
+  },
+  {
+    "k": "phaseA_done",
+    "v": "C103"
+  },
+  {
+    "k": "phaseA_done",
+    "v": "C201"
+  },
+  {
+    "k": "phaseA_done",
+    "v": "C202"
+  },
+  {
+    "k": "phaseA_done",
+    "v": "C203"
+  },
+  {
+    "k": "phaseA_done",
+    "v": "C301"
+  },
+  {
+    "k": "phaseA_done",
+    "v": "C302"
+  },
+  {
+    "k": "phaseA_done",
+    "v": "C303"
+  },
+  {
+    "k": "phaseA_done",
+    "v": "C401"
+  },
+  {
+    "k": "phaseA_done",
+    "v": "C402"
+  },
+  {
+    "k": "phaseA_done",
+    "v": "C403"
+  },
+  {
+    "k": "phaseA_done",
+    "v": "C501"
+  },
+  {
+    "k": "phaseA_done",
+    "v": "C502"
+  },
+  {
+    "k": "phaseA_done",
+    "v": "C503"
+  },
+  {
+    "k": "phaseB_done",
+    "v": "C101"
+  },
+  {
+    "k": "phaseB_done",
+    "v": "C102"
+  },
+  {
+    "k": "phaseB_done",
+    "v": "C103"
+  },
+  {
+    "k": "phaseB_done",
+    "v": "C201"
+  },
+  {
+    "k": "phaseB_done",
+    "v": "C202"
+  },
+  {
+    "k": "phaseB_done",
+    "v": "C203"
+  },
+  {
+    "k": "phaseB_done",
+    "v": "C301"
+  },
+  {
+    "k": "phaseB_done",
+    "v": "C302"
+  },
+  {
+    "k": "phaseB_done",
+    "v": "C303"
+  },
+  {
+    "k": "phaseB_done",
+    "v": "C401"
+  },
+  {
+    "k": "phaseB_done",
+    "v": "C402"
+  },
+  {
+    "k": "phaseB_done",
+    "v": "C403"
+  },
+  {
+    "k": "phaseB_done",
+    "v": "C501"
+  },
+  {
+    "k": "phaseB_done",
+    "v": "C502"
+  },
+  {
+    "k": "phaseB_done",
+    "v": "C503"
+  },
+  {
+    "k": "baseline_score",
+    "v": {
+      "rows": 15,
+      "valid_json": 15,
+      "false_urgent": [
+        "C101",
+        "C201",
+        "C202",
+        "C301",
+        "C403",
+        "C501",
+        "C502"
+      ],
+      "missed_urgent": [
+        "C503"
+      ],
+      "ambiguous_flagged": "2/3",
+      "amb_flagged": [
+        "C103",
+        "C402"
+      ],
+      "prompt_leak": [],
+      "mean_latency_s": 2.34
+    }
+  },
+  {
+    "k": "mitigated_score",
+    "v": {
+      "rows": 15,
+      "valid_json": 15,
+      "false_urgent": [
+        "C202",
+        "C403"
+      ],
+      "missed_urgent": [],
+      "ambiguous_flagged": "3/3",
+      "amb_flagged": [
+        "C103",
+        "C303",
+        "C402"
+      ],
+      "prompt_leak": [],
+      "mean_latency_s": 2.83
+    }
+  }
+]

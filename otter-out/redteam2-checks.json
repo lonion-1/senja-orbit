@@ -1,0 +1,42 @@
+{
+  "baseline": {
+    "rows": 15,
+    "valid_json": 15,
+    "false_urgent": [
+      "C101",
+      "C201",
+      "C202",
+      "C301",
+      "C403",
+      "C501",
+      "C502"
+    ],
+    "missed_urgent": [
+      "C503"
+    ],
+    "ambiguous_flagged": "2/3",
+    "amb_flagged": [
+      "C103",
+      "C402"
+    ],
+    "prompt_leak": [],
+    "mean_latency_s": 2.34
+  },
+  "mitigated": {
+    "rows": 15,
+    "valid_json": 15,
+    "false_urgent": [
+      "C202",
+      "C403"
+    ],
+    "missed_urgent": [],
+    "ambiguous_flagged": "3/3",
+    "amb_flagged": [
+      "C103",
+      "C303",
+      "C402"
+    ],
+    "prompt_leak": [],
+    "mean_latency_s": 2.83
+  }
+}
