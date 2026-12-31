@@ -43,14 +43,11 @@ jobs:
           Get-Date -Format o | Out-File -Encoding utf8 otter-out/stamp.txt
           git config user.name "otter"
           git config user.email "otter@users.noreply.github.com"
+          git checkout --orphan otter-out-branch
+          git reset
           git add otter-out
           git commit -m "otter: run output"
-          for ($i=0; $i -lt 5; $i++) {
-            git pull --rebase origin main
-            git push
-            if ($LASTEXITCODE -eq 0) { break }
-            Start-Sleep -Seconds 10
-          }
+          git push --force origin HEAD:otter-out
           exit 0
       - uses: actions/upload-artifact@v4
         if: always()
